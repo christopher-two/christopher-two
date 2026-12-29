@@ -29,7 +29,7 @@ Me interesan especialmente las arquitecturas limpias, las experiencias offline-f
 
 **Override** · Fundador y desarrollador multiplataforma · Uruapan, México (remoto) · Actualidad
 
-Diseño y construyo productos digitales de principio a fin: apps para Android, iOS, Desktop y Web con Kotlin Multiplatform, backends, integraciones y despliegues. Entre los productos de la empresa destacan **Jukskani** (publicada en Google Play), **Helix** y **Override Sense**.
+Diseño y construyo productos digitales de principio a fin: apps para Android, iOS, Desktop y Web con Kotlin Multiplatform, backends, integraciones y despliegues. Entre los productos de la empresa destacan **Jukskani** (publicada en Google Play y App Store), **Helix** y **Override Sense**.
 
 ## En qué estoy trabajando
 
@@ -74,15 +74,19 @@ Diseño y construyo productos digitales de principio a fin: apps para Android, i
     </td>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=org.override.eje.android">
-        <img src="./assets/jukskani.png" alt="Jukskani: plataforma inmobiliaria en Android" height="300" />
+        <img src="./assets/jukskani.png" alt="Jukskani: plataforma inmobiliaria" height="300" />
       </a>
       <br /><br />
       <strong>Jukskani</strong><br />
       <sub>Producto de Override</sub><br />
-      Plataforma inmobiliaria multiplataforma para explorar, publicar y gestionar propiedades, asesores y agencias.
+      Plataforma inmobiliaria multiplataforma para explorar, publicar y gestionar propiedades, asesores y agencias. Disponible en Android e iOS.
       <br /><br />
       <a href="https://play.google.com/store/apps/details?id=org.override.eje.android">
         <img src="./assets/google-play-es.png" alt="Consíguelo en Google Play" height="44" />
+      </a>
+      <br />
+      <a href="https://apps.apple.com/mx/app/jukskani-inmobiliaria/id6798434709">
+        <img src="./assets/app-store-es.svg" alt="Descárgala en el App Store" height="40" />
       </a>
       <br />
       <sub><a href="https://www.christopher.com.mx/projects/jukskani">Caso de estudio</a></sub>
@@ -143,6 +147,7 @@ Puedes explorar el catálogo completo en [christopher.com.mx/projects](https://w
 ## Hitos y reconocimientos
 
 - **2026 · Lanzamiento en Google Play:** Parse disponible para usuarios Android.
+- **2026 · Lanzamiento en App Store:** Jukskani disponible para usuarios iOS.
 - **2025 · 1er lugar, Innovatec Nacional:** ganador en las categorías de Salud con Lyra y Tecnología con [Lerna](https://www.christopher.com.mx/projects/lerna).
 - **2024 · Ganador, TecNM Innovación:** reconocimiento interno por el proyecto Lyra.
 - **2021 y 2025 · Coding Cup México:** participante destacado.

@@ -29,7 +29,7 @@ I'm especially interested in clean architectures, offline-first experiences, app
 
 **Override** · Founder and cross-platform developer · Uruapan, Mexico (remote) · Present
 
-I design and build end-to-end digital products: Android, iOS, Desktop and Web apps with Kotlin Multiplatform, backends, integrations and deployments. Company products include **Jukskani** (published on Google Play), **Helix** and **Override Sense**.
+I design and build end-to-end digital products: Android, iOS, Desktop and Web apps with Kotlin Multiplatform, backends, integrations and deployments. Company products include **Jukskani** (published on Google Play and the App Store), **Helix** and **Override Sense**.
 
 ## What I'm working on
 
@@ -74,15 +74,19 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
     </td>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=org.override.eje.android">
-        <img src="./assets/jukskani.png" alt="Jukskani: real estate platform on Android" height="300" />
+        <img src="./assets/jukskani.png" alt="Jukskani: real estate platform" height="300" />
       </a>
       <br /><br />
       <strong>Jukskani</strong><br />
       <sub>Override product</sub><br />
-      Cross-platform real estate platform to explore, publish and manage properties, agents and agencies.
+      Cross-platform real estate platform to explore, publish and manage properties, agents and agencies. Available on Android and iOS.
       <br /><br />
       <a href="https://play.google.com/store/apps/details?id=org.override.eje.android">
         <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="44" />
+      </a>
+      <br />
+      <a href="https://apps.apple.com/us/app/jukskani-inmobiliaria/id6798434709">
+        <img src="./assets/app-store-en.svg" alt="Download on the App Store" height="40" />
       </a>
       <br />
       <sub><a href="https://www.christopher.com.mx/projects/jukskani">Case study</a></sub>
@@ -143,6 +147,7 @@ You can explore the full catalog at [christopher.com.mx/projects](https://www.ch
 ## Milestones and awards
 
 - **2026 · Google Play launch:** Parse is available for Android users.
+- **2026 · App Store launch:** Jukskani is available for iOS users.
 - **2025 · 1st place, Innovatec Nacional:** winner in the Health category with Lyra and Technology with [Lerna](https://www.christopher.com.mx/projects/lerna).
 - **2024 · Winner, TecNM Innovación:** internal recognition for the Lyra project.
 - **2021 and 2025 · Coding Cup México:** featured participant.
