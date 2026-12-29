@@ -114,13 +114,9 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
 
 ### Mini projects
 
-Small projects carried through to their final release: finished, documented and with no open roadmap.
-
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **Lumi** | Android app to scan QR and barcodes and generate custom QR codes with AI (Gemini) from natural language. | Kotlin, Jetpack Compose, CameraX, ML Kit, Gemini, Koin | [GitHub](https://github.com/christopher-two/Lumi) · [v1.0.0](https://github.com/christopher-two/Lumi/releases/latest) |
-| **Gallery** | Private local photo gallery for Android with dynamic Material 3 and support for Android 13–17 storage permissions. | Kotlin, Jetpack Compose, Material 3, MediaStore, Coil, Koin, Clean Architecture, MVI | [GitHub](https://github.com/christopher-two/Gallery-App) · [v1.0.0](https://github.com/christopher-two/Gallery-App/releases/latest) |
-| **Bifröst Converter** | Calculator and numeral system converter (binary, octal, decimal and hexadecimal) with arbitrary precision and true cross-platform support: Android, iOS, Desktop and Web. | Kotlin Multiplatform, Compose Multiplatform, Material 3 Expressive, Koin, Kotlin/Wasm | [GitHub](https://github.com/christopher-two/BifrostConverter) · [v1.0.0](https://github.com/christopher-two/BifrostConverter/releases/latest) |
+- [Lumi](https://github.com/christopher-two/Lumi)
+- [Gallery](https://github.com/christopher-two/Gallery-App)
+- [Bifröst Converter](https://github.com/christopher-two/BifrostConverter)
 
 You can explore the full catalog at [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
 
