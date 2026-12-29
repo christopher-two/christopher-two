@@ -112,6 +112,16 @@ Diseño y construyo productos digitales de principio a fin: apps para Android, i
 | **ParkSpot** | App Kotlin Multiplatform para guardar dónde dejaste el auto, gestionar tickets de estacionamiento con temporizador y recibir notificaciones. | Kotlin Multiplatform, Compose Multiplatform, Koin, Room, Ktor, Mapbox | [Caso de estudio](https://www.christopher.com.mx/projects/parkspot) · [Sitio](https://parkspot.christopher.com.mx/) · [GitHub](https://github.com/christopher-two/ParkSpot) |
 | **Atomo** | Ecosistema de servicios digitales (menús, portafolios, tiendas, CVs e invitaciones) con app Android nativa y plataforma web. | Android, Jetpack Compose, Room, Supabase, Astro, Cloudflare | [Caso de estudio](https://www.christopher.com.mx/projects/atomo-web) · [GitHub](https://github.com/christopher-two/Atomo-Web) |
 
+### Mini proyectos
+
+Proyectos pequeños que llevé hasta su versión final: terminados, documentados y sin roadmap abierto.
+
+| Proyecto | Qué es | Stack | Enlaces |
+|---|---|---|---|
+| **Lumi** | App Android para escanear códigos QR y de barras, y generar códigos QR personalizados con IA (Gemini) a partir de lenguaje natural. | Kotlin, Jetpack Compose, CameraX, ML Kit, Gemini, Koin | [GitHub](https://github.com/christopher-two/Lumi) · [v1.0.0](https://github.com/christopher-two/Lumi/releases/latest) |
+| **Gallery** | Galería de fotos local y privada para Android con Material 3 dinámico y soporte para los permisos de almacenamiento de Android 13 a 17. | Kotlin, Jetpack Compose, Material 3, MediaStore, Coil, Koin, Clean Architecture, MVI | [GitHub](https://github.com/christopher-two/Gallery-App) · [v1.0.0](https://github.com/christopher-two/Gallery-App/releases/latest) |
+| **Bifröst Converter** | Calculadora y conversor de sistemas numéricos (binario, octal, decimal y hexadecimal) con precisión arbitraria y multiplataforma real: Android, iOS, Desktop y Web. | Kotlin Multiplatform, Compose Multiplatform, Material 3 Expressive, Koin, Kotlin/Wasm | [GitHub](https://github.com/christopher-two/BifrostConverter) · [v1.0.0](https://github.com/christopher-two/BifrostConverter/releases/latest) |
+
 Puedes explorar el catálogo completo en [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
 
 ## Stack principal
