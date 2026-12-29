@@ -113,7 +113,9 @@ Diseño y construyo productos digitales de principio a fin: apps para Android, i
 <p>
   <a href="https://github.com/christopher-two/Lumi"><img src="./assets/chip-lumi.svg" alt="Lumi" height="30" /></a>&nbsp;
   <a href="https://github.com/christopher-two/Gallery-App"><img src="./assets/chip-gallery.svg" alt="Gallery" height="30" /></a>&nbsp;
-  <a href="https://github.com/christopher-two/BifrostConverter"><img src="./assets/chip-bifrost.svg" alt="Bifröst Converter" height="30" /></a>
+  <a href="https://github.com/christopher-two/BifrostConverter"><img src="./assets/chip-bifrost.svg" alt="Bifröst Converter" height="30" /></a>&nbsp;
+  <a href="https://github.com/christopher-two/Weather"><img src="./assets/chip-weather.svg" alt="Weather" height="30" /></a>&nbsp;
+  <a href="https://github.com/christopher-two/Note-App"><img src="./assets/chip-notes.svg" alt="Notes" height="30" /></a>
 </p>
 
 Puedes explorar el catálogo completo en [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
