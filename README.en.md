@@ -114,9 +114,7 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
 
 ### Mini projects
 
-- [Lumi](https://github.com/christopher-two/Lumi)
-- [Gallery](https://github.com/christopher-two/Gallery-App)
-- [Bifröst Converter](https://github.com/christopher-two/BifrostConverter)
+[Lumi](https://github.com/christopher-two/Lumi) · [Gallery](https://github.com/christopher-two/Gallery-App) · [Bifröst Converter](https://github.com/christopher-two/BifrostConverter)
 
 You can explore the full catalog at [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
 

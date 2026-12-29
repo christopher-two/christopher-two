@@ -114,9 +114,7 @@ Diseño y construyo productos digitales de principio a fin: apps para Android, i
 
 ### Mini proyectos
 
-- [Lumi](https://github.com/christopher-two/Lumi)
-- [Gallery](https://github.com/christopher-two/Gallery-App)
-- [Bifröst Converter](https://github.com/christopher-two/BifrostConverter)
+[Lumi](https://github.com/christopher-two/Lumi) · [Gallery](https://github.com/christopher-two/Gallery-App) · [Bifröst Converter](https://github.com/christopher-two/BifrostConverter)
 
 Puedes explorar el catálogo completo en [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
 
