@@ -1,20 +1,17 @@
 <div align="center">
 
-**English** · <a href="./README.md">Español</a>
+<a href="./README.md">Español</a> · **English**
 
-<img src="./assets/avatar.png" alt="Christopher Alejandro Maldonado Chávez" width="150" height="150" />
-
-# Christopher Two
-
-### Cross-platform developer specializing in Kotlin, Android and Web
-
-![Location](https://img.shields.io/badge/Uruapan%2C%20Mexico-Remote-6E7681?style=flat-square)
-![Availability](https://img.shields.io/badge/Open%20to%20collaborations-2EA043?style=flat-square)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-en-light.svg" />
+  <img src="./assets/banner-en-light.svg" alt="Christopher Two — Cross-platform developer specializing in Kotlin, Android and Web" width="100%" />
+</picture>
 
 <p>
-  <a href="https://www.christopher.com.mx">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/christopher-two/">LinkedIn</a> ·
-  <a href="mailto:hola@christopher.com.mx">Contact</a>
+  <a href="https://www.christopher.com.mx"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/christopher-two/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
+  <a href="mailto:hola@christopher.com.mx"><img src="./assets/btn-email.svg" alt="Email" height="36" /></a>
 </p>
 
 </div>
@@ -52,7 +49,7 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
       Book and PDF reader for Android with smart ML Kit translation, offline reading and a minimalist interface.
       <br /><br />
       <a href="https://play.google.com/store/apps/details?id=org.christophertwo.parse">
-        <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="44" />
+        <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="38" />
       </a>
       <br />
       <sub><a href="https://www.christopher.com.mx/projects/parse">Case study</a></sub>
@@ -67,7 +64,7 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
       System monitor for Android: battery, memory, storage, network, CPU and sensors in real time.
       <br /><br />
       <a href="https://play.google.com/store/apps/details?id=org.override.system.monitor">
-        <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="44" />
+        <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="38" />
       </a>
       <br />
       <sub><a href="https://www.christopher.com.mx/projects/override-system-monitor">Case study</a> · <a href="https://github.com/OverrideLLC/Override-System-Monitor">Source</a></sub>
@@ -82,11 +79,10 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
       Cross-platform real estate platform to explore, publish and manage properties, agents and agencies. Available on Android and iOS.
       <br /><br />
       <a href="https://play.google.com/store/apps/details?id=org.override.eje.android">
-        <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="44" />
-      </a>
-      <br />
+        <img src="./assets/google-play-en.png" alt="Get it on Google Play" height="38" />
+      </a>&nbsp;
       <a href="https://apps.apple.com/us/app/jukskani-inmobiliaria/id6798434709">
-        <img src="./assets/app-store-en.svg" alt="Download on the App Store" height="40" />
+        <img src="./assets/app-store-en.svg" alt="Download on the App Store" height="38" />
       </a>
       <br />
       <sub><a href="https://www.christopher.com.mx/projects/jukskani">Case study</a></sub>
@@ -114,39 +110,21 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
 
 ### Mini projects
 
-[Lumi](https://github.com/christopher-two/Lumi) · [Gallery](https://github.com/christopher-two/Gallery-App) · [Bifröst Converter](https://github.com/christopher-two/BifrostConverter)
+<p>
+  <a href="https://github.com/christopher-two/Lumi"><img src="./assets/chip-lumi.svg" alt="Lumi" height="30" /></a>&nbsp;
+  <a href="https://github.com/christopher-two/Gallery-App"><img src="./assets/chip-gallery.svg" alt="Gallery" height="30" /></a>&nbsp;
+  <a href="https://github.com/christopher-two/BifrostConverter"><img src="./assets/chip-bifrost.svg" alt="Bifröst Converter" height="30" /></a>
+</p>
 
 You can explore the full catalog at [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
 
 ## Main stack
 
-### Cross-platform and mobile
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-
-### Backend, Web and infrastructure
-
-![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=for-the-badge&logo=ktor&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-### On-device AI
-
-![ML Kit](https://img.shields.io/badge/ML%20Kit-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-### Architecture and tooling
-
-`Clean Architecture` · `MVI` · `MVVM` · `Room` · `Koin` · `DataStore` · `Docker` · `GitHub Actions`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-en-light.svg" />
+  <img src="./assets/stack-en-light.svg" alt="Main stack: Kotlin, Kotlin Multiplatform, Compose Multiplatform, Android, Jetpack Compose, Ktor, FastAPI, Astro, TypeScript, WebAssembly, Firebase, Supabase, Cloudflare, Docker, ML Kit, TensorFlow Lite, Clean Architecture, MVI, MVVM, Room, Koin, DataStore and GitHub Actions" width="100%" />
+</picture>
 
 ## Milestones and awards
 
@@ -160,13 +138,15 @@ You can explore the full catalog at [christopher.com.mx/projects](https://www.ch
 
 Have a project or an idea in mind? I'm open to collaborations and new projects; email me at [hola@christopher.com.mx](mailto:hola@christopher.com.mx).
 
-- Email: [hola@christopher.com.mx](mailto:hola@christopher.com.mx)
-- Portfolio: [christopher.com.mx](https://www.christopher.com.mx)
-- LinkedIn: [christopher-two](https://www.linkedin.com/in/christopher-two/)
-- GitHub: [christopher-two](https://github.com/christopher-two)
-- YouTube: [ChristopherTwo](https://www.youtube.com/@ChristopherTwo)
-- Instagram: [@christopher_two_](https://www.instagram.com/christopher_two_/)
-- TikTok: [@christopher_two](https://www.tiktok.com/@christopher_two)
+<p align="center">
+  <a href="https://www.christopher.com.mx"><img src="./assets/contact-portfolio.svg" alt="Portfolio" width="46" height="46" /></a>&nbsp;
+  <a href="mailto:hola@christopher.com.mx"><img src="./assets/contact-email.svg" alt="Email" width="46" height="46" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/christopher-two/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="46" height="46" /></a>&nbsp;
+  <a href="https://github.com/christopher-two"><img src="./assets/contact-github.svg" alt="GitHub" width="46" height="46" /></a>&nbsp;
+  <a href="https://www.youtube.com/@ChristopherTwo"><img src="./assets/contact-youtube.svg" alt="YouTube" width="46" height="46" /></a>&nbsp;
+  <a href="https://www.instagram.com/christopher_two_/"><img src="./assets/contact-instagram.svg" alt="Instagram" width="46" height="46" /></a>&nbsp;
+  <a href="https://www.tiktok.com/@christopher_two"><img src="./assets/contact-tiktok.svg" alt="TikTok" width="46" height="46" /></a>
+</p>
 
 <div align="center">
 
