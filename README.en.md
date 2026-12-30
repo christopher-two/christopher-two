@@ -117,7 +117,8 @@ I design and build end-to-end digital products: Android, iOS, Desktop and Web ap
   <a href="https://github.com/christopher-two/Weather"><img src="./assets/chip-weather.svg" alt="Weather" height="30" /></a>&nbsp;
   <a href="https://github.com/christopher-two/Note-App"><img src="./assets/chip-notes.svg" alt="Notes" height="30" /></a>&nbsp;
   <a href="https://github.com/christopher-two/Camera-Color-Detector-Daelia"><img src="./assets/chip-camera-color.svg" alt="Camera Color Detector" height="30" /></a>&nbsp;
-  <a href="https://github.com/christopher-two/Cotizador-Yazbek"><img src="./assets/chip-cotizador.svg" alt="Cotizador Yazbek" height="30" /></a>
+  <a href="https://github.com/christopher-two/Cotizador-Yazbek"><img src="./assets/chip-cotizador.svg" alt="Cotizador Yazbek" height="30" /></a>&nbsp;
+  <a href="https://github.com/christopher-two/AdivinaColorRgb"><img src="./assets/chip-adivina-color.svg" alt="Adivina el color RGB" height="30" /></a>
 </p>
 
 You can explore the full catalog at [christopher.com.mx/projects](https://www.christopher.com.mx/projects).
